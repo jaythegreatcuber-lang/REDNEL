@@ -1,0 +1,6 @@
+{
+  "name": "Blender Mobile",
+  "description": "Full-featured 3D modeling, sculpting, shading, rigging, animation, and rendering suite designed for mobile and desktop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

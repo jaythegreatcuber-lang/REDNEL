@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html, body, #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: #141414;
+    color: #E6E6E6;
+    letter-spacing: 0.008em;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Authentic Blender 4.3 Rounded Editor Areas & Beveled Headers */
+.blender-area {
+  border-radius: 5px;
+  border: 1px solid #121212;
+  background-color: #282828;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.035);
+}
+
+.blender-area-header {
+  background: linear-gradient(180deg, #343434 0%, #2C2C2C 100%);
+  border-bottom: 1px solid #181818;
+}
+
+/* Authentic Blender thin scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #202020;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4A4A4A;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #626262;
+}
+
+/* Custom range slider matching Blender numeric sliders */
+input[type="range"].blender-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 18px;
+  background: #1B1B1B;
+  border: 1px solid #3D3D3D;
+  border-radius: 3px;
+  outline: none;
+  cursor: ew-resize;
+}
+
+input[type="range"].blender-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 10px;
+  height: 16px;
+  background: #4772B3;
+  border-radius: 2px;
+  cursor: ew-resize;
+}
